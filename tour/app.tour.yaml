@@ -1,0 +1,19 @@
+# Guided-tour manifest for the PitchAssist app shell.
+#
+# This file is the ONLY place the tour carries this app's branding: SDK tour
+# fragments (templates/tour/<sdk>.tour.yaml) stay brand-neutral. The merge,
+# capture and assembly run in CI via RokctAI/shared-workflows
+# .github/workflows/universal-guided-tour.yml; format documentation lives in
+# that repo at scripts/tour/README.md.
+#
+# One chapter: pitch_sdk owns every screen (home SDK, no sign-in), so the
+# tour is the pitch fragment alone.
+app:
+  name: PitchAssist
+  tagline: Your idea is ready. Now you will be too.
+  logo: android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png
+video:
+  hook: "Practise your pitch with a coach only you can see."
+  offer: "Start practising today."
+tour:
+  - fragment: pitch
